@@ -44,14 +44,14 @@
                         <div class="hover">
                             <h4>New to our website?</h4>
                             <p>There are advances being made in science and technology everyday, and a good example of this is the</p>
-                            <a class="primary-btn" href="registration.html">Create an Account</a>
+                            <a class="primary-btn" href="{{ route('register')}}">Create an Account</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="login_form_inner">
                         <h3>Log in to enter</h3>
-                        <form class="row login_form" action="/post-login" method="POST" id="contactForm" novalidate="novalidate">
+                        <form class="row login_form" action="\post-login " method="POST" id="contactForm" novalidate="novalidate">
                             @csrf
                             <div class="col-md-12 form-group">
                                 <input type="email" class="form-control" id="email" name="email" placeholder="Email" onfocus="this.placeholder = ''" onblur="this.placeholder = 'Email'">
